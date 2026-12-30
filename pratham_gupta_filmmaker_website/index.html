@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official creative portfolio of Pratham Gupta — aspiring film writer, director and producer. Explore the Mahabharat web series project.">
+<title>Pratham Gupta | Indian Filmmaker & Director</title>
+<style>
+:root{--bg:#0b0d12;--panel:#151923;--gold:#d8b46a;--muted:#aeb4c0;--white:#f7f5f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#34303a 0,#11131b 42%,#080a10 100%);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;background:#090b12ed;border-bottom:1px solid #d8b46a55;z-index:5;backdrop-filter:blur(12px)}
+nav{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:20px}.brand{font-weight:800;letter-spacing:2px}.brand span{color:var(--gold)}.links{display:flex;gap:22px;color:var(--muted);font-size:14px}.links a:hover{color:var(--gold)}
+.hero{min-height:78vh;display:grid;position:relative;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:70px 0}
+.eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:18px 0}h1 span{color:var(--gold)}
+.lead{font-size:18px;color:var(--muted);max-width:570px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:12px 20px;border:1px solid var(--gold);border-radius:3px;font-weight:bold;font-size:13px;letter-spacing:.5px}.primary{background:var(--gold);color:#15120b}.secondary{color:var(--gold)}
+.portrait{height:500px;max-height:65vh;border:2px solid #d8b46a99;border-radius:6px;background:linear-gradient(145deg,#252a35,#10131b 65%);box-shadow:0 22px 65px #0009,0 0 30px #d8b46a16;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;position:relative;overflow:hidden}
+.portrait:before{content:"";position:absolute;width:310px;height:310px;border:1px solid #d8b46a44;border-radius:50%;box-shadow:0 0 0 35px #d8b46a0c,0 0 0 70px #d8b46a08}
+.placeholder{position:relative;color:#c8cbd2}.placeholder strong{display:block;color:var(--gold);font-size:18px;margin-bottom:8px}
+section{padding:85px 0;border-top:1px solid #d8b46a35;position:relative}section:nth-of-type(even){background:linear-gradient(90deg,#ffffff03,transparent,#ffffff03)}.section-title{font-size:34px;margin:0 0 12px}.sub{color:var(--muted);max-width:700px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin-top:30px}.panel{background:linear-gradient(145deg,#1c202b,#10131b);padding:28px;border:1px solid #d8b46a44;border-radius:5px;box-shadow:0 14px 35px #0005}.panel h3{color:var(--gold);margin-top:0}
+.project{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;margin-top:30px}
+.poster{min-height:340px;border:1px solid #d8b46a99;box-shadow:inset 0 0 70px #0009,0 18px 45px #0007;border-radius:5px;background:radial-gradient(circle at 50% 35%,#5a4427,#171923 58%,#090b10);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.poster .wordmark{font-family:Georgia,serif;font-size:clamp(38px,5vw,60px);letter-spacing:5px;color:#f1d69a;text-shadow:0 3px 18px #000}
+.poster small{display:block;letter-spacing:4px;color:#e7d7b5;font-size:10px;margin-top:10px}
+footer{padding:35px 0;color:var(--muted);font-size:13px;border-top:1px solid #ffffff12}.footerline{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:12px;color:#858c99;margin-top:18px}
+@media(max-width:760px){.hero,.about-grid,.project{grid-template-columns:1fr}.hero{padding-top:50px}.portrait{height:360px;max-height:none}.links{gap:12px;font-size:12px}.links a:nth-child(2){display:none}}
+
+/* Cinematic studio accents */
+.hero:before{content:"";position:absolute;left:-5vw;right:-5vw;top:18px;height:9px;opacity:.28;background:repeating-linear-gradient(90deg,#d8b46a 0 12px,transparent 12px 26px);pointer-events:none}
+.hero:after{content:"";position:absolute;left:-5vw;right:-5vw;bottom:12px;height:9px;opacity:.22;background:repeating-linear-gradient(90deg,#d8b46a 0 12px,transparent 12px 26px);pointer-events:none}
+.hero>div:first-child{position:relative}
+.hero>div:first-child:after{content:"🎥  ✦  🎬";display:block;margin-top:36px;color:#d8b46a;letter-spacing:9px;font-size:22px;opacity:.82}
+.portrait:after{content:"";position:absolute;inset:12px;border:1px solid #ffffff35;pointer-events:none}
+.project .poster{position:relative;overflow:hidden}
+.project .poster:before{content:"🎥";position:absolute;top:18px;right:22px;font-size:34px;opacity:.55;filter:drop-shadow(0 3px 10px #000)}
+.project .poster:after{content:"";position:absolute;left:-20%;right:-20%;top:-70%;height:160%;background:linear-gradient(105deg,transparent 38%,#f7dca51c 49%,transparent 60%);transform:rotate(-8deg);pointer-events:none}
+#about .section-title:before,#project .section-title:before,#contact .section-title:before{content:"✦  ";color:var(--gold);font-size:.65em}
+.btn{transition:transform .2s ease,box-shadow .2s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px #d8b46a25}
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">PRATHAM <span>GUPTA</span></a>
+<div class="links"><a href="#about">About</a><a href="#project">Project</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div>
+<div class="eyebrow">Creative portfolio</div>
+<h1>Pratham<br><span>Gupta.</span></h1>
+<p class="lead">Film Writer · Director · Producer</p>
+<p class="lead">Building stories with imagination, research and a passion for cinema.</p>
+<div class="actions"><a class="btn primary" href="#project">EXPLORE PROJECT</a><a class="btn secondary" href="#about">ABOUT ME</a></div>
+</div>
+<div class="portrait"><img src="pratham.jpg" alt="Portrait of Pratham Gupta" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="placeholder" style="display:none"></div></div>
+</div>
+<section id="about"><div class="wrap">
+<div class="eyebrow">The creator</div><h2 class="section-title">About Pratham</h2>
+<p class="sub">I am an aspiring filmmaker interested in screenwriting, direction, visual storytelling and film production. This portfolio shares my creative journey and selected projects.</p>
+<div class="about-grid">
+<div class="panel"><h3>Creative interests</h3><p>Screenwriting, direction, video editing, visual effects and cinematic storytelling.</p></div>
+<div class="panel"><h3>My approach</h3><p>Learning continuously, researching stories carefully and developing ideas with respect for their cultural context.</p></div>
+</div>
+</div></section>
+<section id="project"><div class="wrap">
+<div class="eyebrow">Featured project</div><h2 class="section-title">MAHABHARAT</h2>
+<div class="project">
+<div class="poster"><img src="mahabharat-poster.png" alt="Mahabharat web series project poster" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:5px"><div class="wordmark" style="position:relative;z-index:1;text-shadow:0 2px 14px #000"></div></div>
+<div><h3>A mythological web series project</h3><p class="sub">A creative project inspired by the Indian epic Mahabharata, its characters, values and timeless questions of dharma, karma, truth and justice.</p><p class="sub">Project status: In development.</p><p class="note">This page describes an independent creative project. Do not add production-company affiliations, cast, release dates or distribution claims unless they are confirmed.</p></div>
+</div>
+</div></section>
+<section id="contact"><div class="wrap">
+<div class="eyebrow">Connect</div><h2 class="section-title">Contact & Updates</h2>
+<p class="sub">Add your public creator links here when ready.</p>
+<div class="actions"><a class="btn secondary" href="https://www.youtube.com/channel/UC0a9y51Fd0yfHwmutjaGyLw" target="_blank" rel="noopener">YOUTUBE</a></div>
+<p class="note">For privacy, publish a dedicated creator email or public business contact only. Avoid putting your home address, personal phone number, date of birth or school details on a public website.</p>
+</div></section>
+</main>
+<footer><div class="wrap footerline"><span>© 2026 Pratham Gupta. Creative portfolio.</span><span>Made for storytelling.</span></div></footer>
+</body></html>
